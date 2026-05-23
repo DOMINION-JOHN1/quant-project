@@ -1,0 +1,13 @@
+# Ignore large CSV data files
+*.csv
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore python virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore agent config/history files
+.claude/
